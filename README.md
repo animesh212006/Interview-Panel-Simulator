@@ -1,11 +1,6 @@
 # Interview-Panel-Simulator
 Interview Panel Simulator is an AI-powered mock interview platform that simulates a real-world panel interview with multiple AI interviewers. It dynamically generates questions, asks follow-ups based on candidate responses, and evaluates performance across technical knowledge, problem-solving, communication, and behavioral skills.
 
-
-# Interview Panel Simulator
-
-An AI-powered platform that simulates realistic panel interviews with multiple virtual interviewers, dynamic questioning, and automated performance evaluation.
-
 ## Overview
 
 **Interview Panel Simulator** is designed to replicate the experience of facing an interview panel rather than a single interviewer.
